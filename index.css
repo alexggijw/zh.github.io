@@ -1,0 +1,95 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/* Шапка */
+.header {
+    background: #f7b2b2;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #000;
+}
+
+/* Главный блок */
+.hero {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+}
+
+.hero-img {
+    background: #fff2a8;
+    width: 200px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+}
+
+/* Кнопки */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #4f46e5;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background: #3730a3;
+}
+
+/* Галерея */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 15px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Подвал */
+.footer {
+    background: #f7b2b2;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
